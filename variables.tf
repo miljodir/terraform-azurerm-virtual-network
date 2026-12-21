@@ -115,8 +115,3 @@ variable "disable_microsegmentation" {
   description = "Disable microsegmentation between subnets? Should only be used if necessary. Defaults to false."
 }
 
-variable "nsg_use_for_each" {
-  type        = bool
-  default     = true
-  description = "Obsolete variable, left in place for backwards compatibility."
-}
