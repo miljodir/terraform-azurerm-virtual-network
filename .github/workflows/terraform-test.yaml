@@ -14,6 +14,9 @@ on:
       - ".github/workflows/terraform-test.yaml"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   module:
     uses: miljodir/workflow-templates/.github/workflows/terraform-test.yaml@terraform-test/v0
